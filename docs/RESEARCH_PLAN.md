@@ -50,7 +50,7 @@ All conditions are evaluated on the exact same held-out problem suite with fixed
 
 ## 5. Phase 1 Concrete Milestone (I Ching Testbed)
 
-Before expanding to *Zi Wei Dou Shu*, *Tarot*, or *Numerology*, Phase 1 must complete and verify:
+Before expanding the research evaluation beyond I Ching to *Zi Wei Dou Shu* and *Numerology*, and before treating the existing *Tarot* and *Lenormand* engines as benchmarked research systems, Phase 1 must complete and verify:
 1. Pure deterministic I Ching engine (`core/iching.py`) with 100% unit-test coverage of algebraic invariants (King Wen mapping, trigram decomposition, nuclear/inverted/opposite transformations, moving lines, Five-Element bindings).
 2. Clean, provenance-verified canonical corpus (`corpus/iching/`) with explicit edition metadata.
 3. Benchmark task suite covering 4 difficulty tiers (Single-state lookup, Multi-step state transformation, Constraint consistency check, Isomorphic symbol-permutation probe).
