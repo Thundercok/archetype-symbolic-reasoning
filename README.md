@@ -39,7 +39,7 @@ Given an input specification $q$, a model must produce both a symbolic derivatio
 |:---|:---|:---|:---|:---|
 | **Phase 1** | **I Ching (*Kinh Dịch*)** | 6-bit Boolean lattice ($\mathbb{Z}_2^6$), 64 states, 384 lines, $O(2^6)$ transitions | Deterministic kernel + Baseline vs. Grounded LLM evaluation | Active |
 | **Phase 2** | **Zi Wei Dou Shu (*Tử Vi*)** | Lunisolar calendar bijection + 12-palace combinatorial star graph | Multi-step constraint propagation & relational consistency | Planned |
-| **Phase 3** | **Tarot & Numerology** | Directed spread graphs + modular arithmetic reduction | Cross-ontology alignment & counterfactual consistency | Planned |
+| **Phase 3** | **Tarot & Lenormand** (deterministic core implemented); **Numerology** (planned) | Directed spread graphs; modular arithmetic reduction (planned) | Cross-ontology alignment & counterfactual consistency | Card-system core implemented; broader evaluation planned |
 
 ---
 
